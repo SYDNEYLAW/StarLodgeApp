@@ -1,0 +1,107 @@
+{
+  "branding": {
+    "name": "The Star Lodge",
+    "location": "Narrandera, NSW",
+    "welcomeMessage": "Welcome to The Star Lodge. We hope you enjoy your stay in the heart of Narrandera.",
+    "colors": {
+      "primary": "#1e3a8a",
+      "accent": "#fbbf24"
+    }
+  },
+  "guestInfo": {
+    "wifi": {
+      "network": "StarLodge_Guest",
+      "password": "starlodgeguest"
+    },
+    "timings": {
+      "checkIn": "2:00 PM",
+      "checkOut": "10:00 AM"
+    },
+    "reception": {
+      "phone": "02 6959 1234",
+      "hours": "7:00 AM - 9:00 PM"
+    },
+    "rules": [
+      "Quiet hours are from 10:00 PM to 7:00 AM.",
+      "No smoking in rooms.",
+      "Please keep common areas clean."
+    ]
+  },
+  "services": [
+    {
+      "title": "Room Amenities",
+      "description": "Tea/Coffee making facilities, TV, Air Conditioning, Fresh Towels."
+    },
+    {
+      "title": "Laundry",
+      "description": "Coin-operated laundry available at the rear of the lodge. $4 per wash, $4 per dry."
+    },
+    {
+      "title": "Parking",
+      "description": "Free parking is available for one vehicle per room directly outside your unit."
+    },
+    {
+      "title": "Emergency",
+      "description": "In case of emergency, dial 000. For after-hours lodge assistance, call 0400 123 456."
+    }
+  ],
+  "localGuide": [
+    {
+      "category": "Attractions",
+      "items": [
+        {
+          "name": "Narrandera Koala Reserve",
+          "description": "Spot koalas in their natural habitat. Great for a walk."
+        },
+        {
+          "name": "Lake Talbot Water Park",
+          "description": "Swimming pools and water slides on the lake shore."
+        },
+        {
+          "name": "Narrandera Fisheries Centre",
+          "description": "Learn about native fish and the river ecosystem."
+        }
+      ]
+    },
+    {
+      "category": "Dining",
+      "items": [
+        {
+          "name": "The Early Bird Cafe",
+          "description": "Great coffee and breakfast options."
+        },
+        {
+          "name": "Narrandera Ex-Servicemen's Club",
+          "description": "Good pub food and family dining."
+        }
+      ]
+    },
+    {
+      "category": "Essentials",
+      "items": [
+        {
+          "name": "Coles Narrandera",
+          "description": "Supermarket for all your grocery needs."
+        },
+        {
+          "name": "Narrandera Pharmacy",
+          "description": "Located on East Street."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get a late check-out?",
+      "answer": "Late check-out may be available upon request, subject to availability. Please contact reception."
+    },
+    {
+      "question": "Is breakfast included?",
+      "answer": "We offer a continental breakfast pack for purchase at reception."
+    },
+    {
+      "question": "Are pets allowed?",
+      "answer": "We have specific pet-friendly rooms. Please enquire at reception."
+    }
+  ]
+}
